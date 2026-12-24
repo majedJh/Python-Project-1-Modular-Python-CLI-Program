@@ -2,7 +2,7 @@
 
 A modular command-line Python program developed for the "Introduction to Programming" (EPR) course at Goethe University Frankfurt (Winter Semester 2026/27). It provides a looping text menu that connects three standalone modules: a course-page launcher, a step-by-step decimal-to-base converter, and a Chaos Game drawing script using Turtle graphics.
 
-**Date:** [YYYY-MM-DD]
+**Date:** [14/11/2026]
 
 ## Table of contents
 
